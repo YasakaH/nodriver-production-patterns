@@ -47,5 +47,10 @@ MIT
 
 The complete production implementation is available in:
 
-Python Browser Automation Cookbook
+Python Browser Automation Cookbook (30 production recipes)
 https://haniniverse74.gumroad.com/l/python-browser-automation-cookbook?ref=github-patterns
+
+For running many browsers in production (queues, crash recovery, proxy pools, change detection):
+
+Browser Automation Playbook (58 recipes + 5 production case studies)
+https://haniniverse74.gumroad.com/l/browser-automation-playbook?ref=github-patterns
