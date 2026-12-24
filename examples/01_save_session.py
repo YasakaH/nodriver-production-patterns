@@ -2,7 +2,9 @@
 Keep a login between nodriver runs.
 
 Two ways:
-  1. Persistent profile (recommended): pass the same user_data_dir every run.
+  1. Persistent profile: pass the same user_data_dir every run.
+     This keeps cookies and local storage, but a restart can still lose a login
+     if Chrome has not written the profile yet.
      Chrome keeps cookies, local storage and cache in that folder.
   2. Cookie file: save cookies after login, load them in a later run.
      Only cookies come back, not local storage.
