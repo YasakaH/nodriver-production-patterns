@@ -39,6 +39,29 @@ Full explanations of the patterns behind the failures these recipes prevent:
 - 5 mistakes new nodriver users make (and how to avoid them):
   https://versatilesparks.qzz.io/blog/5-mistakes-nodriver-beginners/
 
+## Examples
+
+Small, complete scripts you can run as they are:
+
+```
+examples/
+├── 01_save_session.py          # keep a login between runs (profile folder or cookie file)
+├── 02_profile_per_browser.py   # avoid "Failed to connect to browser" from a shared profile folder
+└── 03_headless_start.py        # start headless, and what to do if it fails on older nodriver versions
+```
+
+```bash
+pip install nodriver
+python examples/01_save_session.py profile   # run twice with the same ./profiles/account-1
+python examples/01_save_session.py cookies   # first run saves session.dat, second run loads it
+python examples/02_profile_per_browser.py
+python examples/03_headless_start.py
+```
+
+Set `HEADLESS=1` to run the first two without a window. Replace the placeholder URLs in `01_save_session.py` with your own login and account pages.
+
+These examples go with the patterns in [`patterns/browser-profile-management.md`](patterns/browser-profile-management.md) and [`patterns/session-health-check.md`](patterns/session-health-check.md).
+
 ## License
 
 MIT
