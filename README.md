@@ -16,6 +16,12 @@ Covers:
 - Python Browser Automation Cookbook (30 recipes): https://versatilesparks.qzz.io/books/cookbook/
 - Browser Automation Playbook (58 recipes and 5 case studies): https://versatilesparks.qzz.io/books/playbook/
 
+Free nodriver tools from the same author:
+
+- [nodriver-ai-rules](https://github.com/YasakaH/nodriver-ai-rules): guardrails that help AI coding assistants write correct async nodriver code
+- [selenium-to-nodriver](https://github.com/YasakaH/selenium-to-nodriver): scans a Selenium script and prints a line-by-line migration report
+- [nodriver-compat](https://github.com/YasakaH/nodriver-compat): weekly check of the latest nodriver with stable Chrome
+
 ## Structure
 
 ```
