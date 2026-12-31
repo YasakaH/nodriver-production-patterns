@@ -10,6 +10,12 @@ Covers:
 - ✓ browser recovery
 - ✓ profile isolation
 
+## Want to learn more about nodriver?
+
+- Free 4-page sample: https://haniniverse74.gumroad.com/l/nodriver-free-sample
+- Python Browser Automation Cookbook (30 recipes): https://versatilesparks.qzz.io/books/cookbook/
+- Browser Automation Playbook (58 recipes and 5 case studies): https://versatilesparks.qzz.io/books/playbook/
+
 ## Structure
 
 ```
